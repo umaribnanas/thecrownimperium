@@ -3,6 +3,20 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
+  /* CSS HEX */
+  --emerald-depths: #0b5844ff;
+  --onyx: #0b0b0bff;
+  --metallic-gold: #d4af37ff;
+  --soft-linen: #f5f1e8ff;
+  --indigo: #4b006eff;
+
+  /* CSS HSL */
+  --emerald-depths: hsla(164, 78%, 19%, 1);
+  --onyx: hsla(0, 0%, 4%, 1);
+  --metallic-gold: hsla(46, 65%, 52%, 1);
+  --soft-linen: hsla(42, 39%, 94%, 1);
+  --indigo: hsla(281, 100%, 22%, 1);
 }
 
 @theme inline {
